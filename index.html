@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FashionKita - Toko Online Pakaian & Fashion</title>
+    <meta
+      name="description"
+      content="FashionKita adalah toko online pakaian dan fashion modern dengan koleksi pria & wanita, promo menarik, dan checkout cepat."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#produk">Lewati ke produk</a>
+
+    <header class="hero" id="beranda">
+      <nav class="navbar container" aria-label="Navigasi utama">
+        <div class="logo">FashionKita</div>
+        <ul class="nav-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn btn-outline" id="ctaShop">Belanja Sekarang</button>
+          <button class="cart-pill" id="openCart" aria-label="Lihat keranjang">
+            🛒 <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hero-content container">
+        <p class="tag">Koleksi Fashion Terkini 2026</p>
+        <h1>Tampil Percaya Diri dengan Produk Pakaian Pilihan</h1>
+        <p>
+          Temukan outfit kasual, formal, dan streetwear dengan kualitas terbaik,
+          harga terjangkau, dan pengiriman cepat ke seluruh Indonesia.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#produk">Lihat Produk</a>
+          <a class="btn btn-secondary" href="#kontak">Hubungi Kami</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="container products" id="produk">
+        <div class="section-title">
+          <h2>Produk Unggulan</h2>
+          <p>Pilih gaya favoritmu dari koleksi pakaian pria & wanita.</p>
+        </div>
+
+        <div class="toolbar" aria-label="Filter produk">
+          <label>
+            Cari Produk
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="contoh: hoodie, dress, chino"
+            />
+          </label>
+          <label>
+            Kategori
+            <select id="categoryFilter">
+              <option value="all">Semua</option>
+              <option value="Pria">Pria</option>
+              <option value="Wanita">Wanita</option>
+              <option value="Unisex">Unisex</option>
+            </select>
+          </label>
+          <label>
+            Urutkan
+            <select id="sortFilter">
+              <option value="popular">Terpopuler</option>
+              <option value="price-asc">Harga Termurah</option>
+              <option value="price-desc">Harga Tertinggi</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="result-info" id="resultInfo" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="promo" aria-label="Penawaran promo">
+        <div class="container promo-content">
+          <h3>Diskon Spesial Hingga 30%</h3>
+          <p>Untuk pembelian pertama dengan kode: <strong>FASHIONNEW</strong></p>
+          <button class="btn btn-primary" id="copyPromo">Salin Kode Promo</button>
+          <p id="promoStatus" class="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="container about" id="tentang">
+        <div>
+          <h2>Tentang FashionKita</h2>
+          <p>
+            FashionKita adalah toko online yang berfokus pada produk pakaian dan
+            fashion berkualitas. Kami menghadirkan pilihan model terbaru setiap
+            minggu agar kamu selalu up-to-date.
+          </p>
+          <ul>
+            <li>✅ Bahan premium & nyaman dipakai</li>
+            <li>✅ Tersedia ukuran lengkap S - XXL</li>
+            <li>✅ Garansi tukar ukuran 7 hari</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h4>Layanan Kami</h4>
+          <p>Pengiriman cepat, pembayaran aman, dan CS responsif 24/7.</p>
+        </div>
+      </section>
+
+      <section class="container contact" id="kontak">
+        <div class="section-title">
+          <h2>Hubungi Kami</h2>
+          <p>Isi formulir untuk konsultasi produk atau pertanyaan lainnya.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label>
+            Nama
+            <input type="text" name="nama" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Pesan
+            <textarea name="pesan" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <p id="formStatus" class="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 FashionKita. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
